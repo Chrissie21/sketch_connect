@@ -1,0 +1,1 @@
+{"name":"Sketch Connect Verification Fixture","identifier":"local.sketch-connect.verification","version":"0.1.0","scope":"application","disableCocoaScriptPreprocessor":true,"commands":[{"name":"Manual edit fixture","identifier":"edit","script":"edit.js"}]}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="850" viewBox="0 0 1240 850" role="img" aria-labelledby="title desc">
+<title id="title">Sketch Connect implemented architecture</title>
+<desc id="desc">A Go CLI prepares local assets and extracts an embedded plugin into private temporary storage. Sketchtool dispatches JavaScript inside Sketch, where normalization and preflight precede editable native layer and flow updates. The plugin writes a JSON response and can export PNG previews. Temporary transport is removed after command completion.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#94a3b8"/></marker></defs>
+<rect width="1240" height="850" rx="24" fill="#0f172a"/>
+<g font-family="Arial, sans-serif"><text x="44" y="54" fill="#f8fafc" font-size="29" font-weight="bold">Sketch Connect</text><text x="44" y="83" fill="#94a3b8" font-size="17">Implemented local bridge · documentation reviewed 31 October 2026</text>
+<rect x="675" y="122" width="520" height="540" rx="22" fill="#17243b" stroke="#475569"/>
+<text x="700" y="154" fill="#cbd5e1" font-size="17">Inside the Sketch application</text>
+
+<rect x="44" y="180" width="235" height="100" rx="14" fill="#2563eb"/>
+<text x="62" y="210" fill="white" font-size="18" font-weight="bold">AI / Terminal</text>
+<text x="62" y="237" fill="#e2e8f0" font-size="15">JSON spec or small patch</text>
+<rect x="332" y="180" width="280" height="120" rx="14" fill="#2563eb"/>
+<text x="350" y="210" fill="white" font-size="18" font-weight="bold">Go CLI</text>
+<text x="350" y="237" fill="#e2e8f0" font-size="15">Parse flags · explicit target</text>
+<text x="350" y="259" fill="#e2e8f0" font-size="15">Prepare assets and fonts</text>
+<text x="350" y="281" fill="#e2e8f0" font-size="15">Embed and extract plugin</text>
+<rect x="332" y="350" width="280" height="100" rx="14" fill="#334155"/>
+<text x="350" y="380" fill="white" font-size="18" font-weight="bold">Private temporary files</text>
+<text x="350" y="407" fill="#e2e8f0" font-size="15">Plugin + request spec</text>
+<text x="350" y="429" fill="#e2e8f0" font-size="15">Response JSON</text>
+<rect x="332" y="500" width="280" height="100" rx="14" fill="#334155"/>
+<text x="350" y="530" fill="white" font-size="18" font-weight="bold">Bundled sketchtool</text>
+<text x="350" y="557" fill="#e2e8f0" font-size="15">run plugin dispatch</text>
+<text x="350" y="579" fill="#e2e8f0" font-size="15">Small JSON context</text>
+<rect x="700" y="180" width="470" height="100" rx="14" fill="#7c3aed"/>
+<text x="718" y="210" fill="white" font-size="18" font-weight="bold">JavaScript dispatcher</text>
+<text x="718" y="237" fill="#e2e8f0" font-size="15">Context · document lookup · inspection</text>
+<rect x="700" y="330" width="470" height="100" rx="14" fill="#7c3aed"/>
+<text x="718" y="360" fill="white" font-size="18" font-weight="bold">Normalize and preflight</text>
+<text x="718" y="387" fill="#e2e8f0" font-size="15">Templates · styles · parent ordering</text>
+<text x="718" y="409" fill="#e2e8f0" font-size="15">Tagged IDs · types · assets · fonts</text>
+<rect x="700" y="480" width="470" height="100" rx="14" fill="#047857"/>
+<text x="718" y="510" fill="white" font-size="18" font-weight="bold">Native document updates</text>
+<text x="718" y="537" fill="#e2e8f0" font-size="15">Editable layers · selective fields</text>
+<text x="718" y="559" fill="#e2e8f0" font-size="15">Stable metadata · prototype flow IDs</text>
+<rect x="700" y="705" width="470" height="100" rx="14" fill="#047857"/>
+<text x="718" y="735" fill="white" font-size="18" font-weight="bold">Optional PNG previews</text>
+<text x="718" y="762" fill="#e2e8f0" font-size="15">Included artboards · node-ID filenames</text>
+<text x="718" y="784" fill="#e2e8f0" font-size="15">Editable document saved from Sketch</text>
+<rect x="44" y="705" width="568" height="100" rx="14" fill="#334155"/>
+<text x="62" y="735" fill="white" font-size="18" font-weight="bold">Important boundaries</text>
+<text x="62" y="762" fill="#e2e8f0" font-size="15">Temporary IPC is not a persistent queue.</text>
+<text x="62" y="784" fill="#e2e8f0" font-size="15">Timeout does not prove in-app cancellation.</text>
+<text x="62" y="806" fill="#e2e8f0" font-size="15">Preflight and undo grouping do not guarantee rollback.</text>
+<path d="M279 230 H322" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<path d="M472 300 V340" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<path d="M472 450 V490" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<path d="M612 550 H650 V230 H690" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<path d="M935 280 V320" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<path d="M935 430 V470" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<path d="M935 580 V695" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<path d="M700 530 H665 V635 H472 V460" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<text x="44" y="365" fill="#cbd5e1" font-size="16">Asset cache remains local.</text><text x="44" y="392" fill="#94a3b8" font-size="15">PNG / JPEG / WebP / SVG</text><text x="44" y="419" fill="#94a3b8" font-size="15">Session font activation</text><text x="44" y="480" fill="#cbd5e1" font-size="16">Plugin writes results;</text><text x="44" y="507" fill="#cbd5e1" font-size="16">CLI reads and cleans up.</text><text x="44" y="835" fill="#94a3b8" font-size="14">Architecture based on source and prior evidence. This documentation pass did not launch Sketch or modify a design.</text></g></svg>

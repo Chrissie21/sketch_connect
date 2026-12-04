@@ -1,0 +1,1382 @@
+{
+  "version": 1,
+  "project": "fundfolk-opening",
+  "page": "Fundfolk \u00b7 Opening from Flutter source",
+  "start": "intro-1",
+  "fonts": [
+    "../../Fundfolk/frontend/assets/fonts/PxGrotesk-Regular.otf",
+    "../../Fundfolk/frontend/assets/fonts/PxGrotesk-Bold.otf",
+    "../../Fundfolk/frontend/assets/fonts/HelveticaNowDisplay-CnBd.otf"
+  ],
+  "assets": {
+    "community-bars": {
+      "path": "assets/community-bars-framed.svg"
+    },
+    "introtradechain": {
+      "path": "../../Fundfolk/frontend/assets/images/introtradechain.webp",
+      "monochrome": true
+    },
+    "introftecashback": {
+      "path": "../../Fundfolk/frontend/assets/images/introftecashback.webp",
+      "monochrome": true
+    },
+    "introfollowtraders": {
+      "path": "../../Fundfolk/frontend/assets/images/introfollowtraders.webp",
+      "monochrome": true
+    },
+    "introfteapy": {
+      "path": "../../Fundfolk/frontend/assets/images/introfteapy.webp",
+      "monochrome": true
+    },
+    "introjoinclubs": {
+      "path": "../../Fundfolk/frontend/assets/images/introjoinclubs.webp",
+      "monochrome": true
+    }
+  },
+  "styles": {
+    "display": {
+      "fontFamily": "Helvetica Now Display",
+      "fontWeight": 9,
+      "fontStretch": "condensed",
+      "fontSize": 24,
+      "lineHeight": 27.6,
+      "textColor": "#000000",
+      "alignment": "center"
+    },
+    "body": {
+      "fontFamily": "Px Grotesk",
+      "fontWeight": 5,
+      "fontSize": 16,
+      "lineHeight": 20.8,
+      "textColor": "#000000",
+      "alignment": "center"
+    },
+    "button": {
+      "fontFamily": "Px Grotesk",
+      "fontWeight": 9,
+      "fontSize": 15,
+      "textColor": "#F5F5F5",
+      "alignment": "center"
+    }
+  },
+  "nodes": [
+    {
+      "id": "intro-1",
+      "type": "artboard",
+      "parent": "$page",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "name": "01 \u00b7 SAVE WITH YOUR PEOPLE",
+      "background": "#F5F5F5"
+    },
+    {
+      "id": "intro-1.artwork",
+      "type": "image",
+      "parent": "intro-1",
+      "frame": {
+        "x": 0.0,
+        "y": 42.2,
+        "width": 390,
+        "height": 847.9104477611941
+      },
+      "asset": "introtradechain",
+      "fit": "stretch",
+      "name": "Source WebP \u00b7 embedded monochrome PNG"
+    },
+    {
+      "id": "intro-1.title",
+      "type": "text",
+      "parent": "intro-1",
+      "frame": {
+        "x": 40,
+        "y": 569.7,
+        "width": 310,
+        "height": 55.2
+      },
+      "text": "SAVE WITH\nYOUR PEOPLE",
+      "styleRef": "display",
+      "style": {}
+    },
+    {
+      "id": "intro-1.description",
+      "type": "text",
+      "parent": "intro-1",
+      "frame": {
+        "x": 40,
+        "y": 636.9000000000001,
+        "width": 310,
+        "height": 62.4
+      },
+      "text": "Bring your group together around the things you want to achieve.",
+      "styleRef": "body",
+      "style": {}
+    },
+    {
+      "id": "intro-1.indicator-1",
+      "type": "shape",
+      "parent": "intro-1",
+      "frame": {
+        "x": 154.0,
+        "y": 719.12,
+        "width": 22,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#7C3AED"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-1.indicator-2",
+      "type": "shape",
+      "parent": "intro-1",
+      "frame": {
+        "x": 184.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-1.indicator-3",
+      "type": "shape",
+      "parent": "intro-1",
+      "frame": {
+        "x": 199.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-1.indicator-4",
+      "type": "shape",
+      "parent": "intro-1",
+      "frame": {
+        "x": 214.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-1.indicator-5",
+      "type": "shape",
+      "parent": "intro-1",
+      "frame": {
+        "x": 229.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-1.continue",
+      "type": "group",
+      "parent": "intro-1",
+      "frame": {
+        "x": 16,
+        "y": 754,
+        "width": 358,
+        "height": 56
+      },
+      "flow": "intro-2"
+    },
+    {
+      "id": "intro-1.continue.background",
+      "type": "shape",
+      "parent": "intro-1.continue",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 358,
+        "height": 56
+      },
+      "radius": 28.0,
+      "style": {
+        "fills": [
+          "#000000"
+        ],
+        "borders": []
+      }
+    },
+    {
+      "id": "intro-1.continue.label",
+      "type": "text",
+      "parent": "intro-1.continue",
+      "frame": {
+        "x": 16,
+        "y": 18.25,
+        "width": 326,
+        "height": 19.5
+      },
+      "text": "Continue",
+      "styleRef": "button",
+      "style": {
+        "fontSize": 15,
+        "textColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "intro-1.home-indicator",
+      "type": "shape",
+      "parent": "intro-1",
+      "frame": {
+        "x": 128.0,
+        "y": 831,
+        "width": 134,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#000000"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-2",
+      "type": "artboard",
+      "parent": "$page",
+      "frame": {
+        "x": 440,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "name": "02 \u00b7 EVERY CONTRIBUTION COUNTS",
+      "background": "#F5F5F5"
+    },
+    {
+      "id": "intro-2.artwork",
+      "type": "image",
+      "parent": "intro-2",
+      "frame": {
+        "x": 0.0,
+        "y": 42.2,
+        "width": 390,
+        "height": 847.9104477611941
+      },
+      "asset": "introftecashback",
+      "fit": "stretch",
+      "name": "Source WebP \u00b7 embedded monochrome PNG"
+    },
+    {
+      "id": "intro-2.title",
+      "type": "text",
+      "parent": "intro-2",
+      "frame": {
+        "x": 40,
+        "y": 569.7,
+        "width": 310,
+        "height": 55.2
+      },
+      "text": "EVERY CONTRIBUTION\nCOUNTS",
+      "styleRef": "display",
+      "style": {}
+    },
+    {
+      "id": "intro-2.description",
+      "type": "text",
+      "parent": "intro-2",
+      "frame": {
+        "x": 40,
+        "y": 636.9000000000001,
+        "width": 310,
+        "height": 62.4
+      },
+      "text": "Keep contributions, due dates and your shared progress in view.",
+      "styleRef": "body",
+      "style": {}
+    },
+    {
+      "id": "intro-2.indicator-1",
+      "type": "shape",
+      "parent": "intro-2",
+      "frame": {
+        "x": 154.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-2.indicator-2",
+      "type": "shape",
+      "parent": "intro-2",
+      "frame": {
+        "x": 169.0,
+        "y": 719.12,
+        "width": 22,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#7C3AED"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-2.indicator-3",
+      "type": "shape",
+      "parent": "intro-2",
+      "frame": {
+        "x": 199.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-2.indicator-4",
+      "type": "shape",
+      "parent": "intro-2",
+      "frame": {
+        "x": 214.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-2.indicator-5",
+      "type": "shape",
+      "parent": "intro-2",
+      "frame": {
+        "x": 229.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-2.continue",
+      "type": "group",
+      "parent": "intro-2",
+      "frame": {
+        "x": 16,
+        "y": 754,
+        "width": 358,
+        "height": 56
+      },
+      "flow": "intro-3"
+    },
+    {
+      "id": "intro-2.continue.background",
+      "type": "shape",
+      "parent": "intro-2.continue",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 358,
+        "height": 56
+      },
+      "radius": 28.0,
+      "style": {
+        "fills": [
+          "#000000"
+        ],
+        "borders": []
+      }
+    },
+    {
+      "id": "intro-2.continue.label",
+      "type": "text",
+      "parent": "intro-2.continue",
+      "frame": {
+        "x": 16,
+        "y": 18.25,
+        "width": 326,
+        "height": 19.5
+      },
+      "text": "Continue",
+      "styleRef": "button",
+      "style": {
+        "fontSize": 15,
+        "textColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "intro-2.home-indicator",
+      "type": "shape",
+      "parent": "intro-2",
+      "frame": {
+        "x": 128.0,
+        "y": 831,
+        "width": 134,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#000000"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-3",
+      "type": "artboard",
+      "parent": "$page",
+      "frame": {
+        "x": 880,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "name": "03 \u00b7 BORROW WITH A CLEAR PLAN",
+      "background": "#F5F5F5"
+    },
+    {
+      "id": "intro-3.artwork",
+      "type": "image",
+      "parent": "intro-3",
+      "frame": {
+        "x": 0.0,
+        "y": 42.2,
+        "width": 390,
+        "height": 847.9104477611941
+      },
+      "asset": "introfollowtraders",
+      "fit": "stretch",
+      "name": "Source WebP \u00b7 embedded monochrome PNG"
+    },
+    {
+      "id": "intro-3.title",
+      "type": "text",
+      "parent": "intro-3",
+      "frame": {
+        "x": 40,
+        "y": 569.7,
+        "width": 310,
+        "height": 55.2
+      },
+      "text": "BORROW WITH\nA CLEAR PLAN",
+      "styleRef": "display",
+      "style": {}
+    },
+    {
+      "id": "intro-3.description",
+      "type": "text",
+      "parent": "intro-3",
+      "frame": {
+        "x": 40,
+        "y": 636.9000000000001,
+        "width": 310,
+        "height": 62.4
+      },
+      "text": "Understand the terms. Follow the approvals. Keep track of repayments.",
+      "styleRef": "body",
+      "style": {}
+    },
+    {
+      "id": "intro-3.indicator-1",
+      "type": "shape",
+      "parent": "intro-3",
+      "frame": {
+        "x": 154.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-3.indicator-2",
+      "type": "shape",
+      "parent": "intro-3",
+      "frame": {
+        "x": 169.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-3.indicator-3",
+      "type": "shape",
+      "parent": "intro-3",
+      "frame": {
+        "x": 184.0,
+        "y": 719.12,
+        "width": 22,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#7C3AED"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-3.indicator-4",
+      "type": "shape",
+      "parent": "intro-3",
+      "frame": {
+        "x": 214.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-3.indicator-5",
+      "type": "shape",
+      "parent": "intro-3",
+      "frame": {
+        "x": 229.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-3.continue",
+      "type": "group",
+      "parent": "intro-3",
+      "frame": {
+        "x": 16,
+        "y": 754,
+        "width": 358,
+        "height": 56
+      },
+      "flow": "intro-4"
+    },
+    {
+      "id": "intro-3.continue.background",
+      "type": "shape",
+      "parent": "intro-3.continue",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 358,
+        "height": 56
+      },
+      "radius": 28.0,
+      "style": {
+        "fills": [
+          "#000000"
+        ],
+        "borders": []
+      }
+    },
+    {
+      "id": "intro-3.continue.label",
+      "type": "text",
+      "parent": "intro-3.continue",
+      "frame": {
+        "x": 16,
+        "y": 18.25,
+        "width": 326,
+        "height": 19.5
+      },
+      "text": "Continue",
+      "styleRef": "button",
+      "style": {
+        "fontSize": 15,
+        "textColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "intro-3.home-indicator",
+      "type": "shape",
+      "parent": "intro-3",
+      "frame": {
+        "x": 128.0,
+        "y": 831,
+        "width": 134,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#000000"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-4",
+      "type": "artboard",
+      "parent": "$page",
+      "frame": {
+        "x": 1320,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "name": "04 \u00b7 YOUR GROUP. ON THE SAME PAGE.",
+      "background": "#F5F5F5"
+    },
+    {
+      "id": "intro-4.artwork",
+      "type": "image",
+      "parent": "intro-4",
+      "frame": {
+        "x": 0.0,
+        "y": 42.2,
+        "width": 390,
+        "height": 847.9104477611941
+      },
+      "asset": "introfteapy",
+      "fit": "stretch",
+      "name": "Source WebP \u00b7 embedded monochrome PNG"
+    },
+    {
+      "id": "intro-4.title",
+      "type": "text",
+      "parent": "intro-4",
+      "frame": {
+        "x": 40,
+        "y": 569.7,
+        "width": 310,
+        "height": 55.2
+      },
+      "text": "YOUR GROUP.\nON THE SAME PAGE.",
+      "styleRef": "display",
+      "style": {}
+    },
+    {
+      "id": "intro-4.description",
+      "type": "text",
+      "parent": "intro-4",
+      "frame": {
+        "x": 40,
+        "y": 636.9000000000001,
+        "width": 310,
+        "height": 62.4
+      },
+      "text": "Stay close to your records, decisions and the people behind them.",
+      "styleRef": "body",
+      "style": {}
+    },
+    {
+      "id": "intro-4.indicator-1",
+      "type": "shape",
+      "parent": "intro-4",
+      "frame": {
+        "x": 154.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-4.indicator-2",
+      "type": "shape",
+      "parent": "intro-4",
+      "frame": {
+        "x": 169.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-4.indicator-3",
+      "type": "shape",
+      "parent": "intro-4",
+      "frame": {
+        "x": 184.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-4.indicator-4",
+      "type": "shape",
+      "parent": "intro-4",
+      "frame": {
+        "x": 199.0,
+        "y": 719.12,
+        "width": 22,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#7C3AED"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-4.indicator-5",
+      "type": "shape",
+      "parent": "intro-4",
+      "frame": {
+        "x": 229.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-4.continue",
+      "type": "group",
+      "parent": "intro-4",
+      "frame": {
+        "x": 16,
+        "y": 754,
+        "width": 358,
+        "height": 56
+      },
+      "flow": "intro-5"
+    },
+    {
+      "id": "intro-4.continue.background",
+      "type": "shape",
+      "parent": "intro-4.continue",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 358,
+        "height": 56
+      },
+      "radius": 28.0,
+      "style": {
+        "fills": [
+          "#000000"
+        ],
+        "borders": []
+      }
+    },
+    {
+      "id": "intro-4.continue.label",
+      "type": "text",
+      "parent": "intro-4.continue",
+      "frame": {
+        "x": 16,
+        "y": 18.25,
+        "width": 326,
+        "height": 19.5
+      },
+      "text": "Continue",
+      "styleRef": "button",
+      "style": {
+        "fontSize": 15,
+        "textColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "intro-4.home-indicator",
+      "type": "shape",
+      "parent": "intro-4",
+      "frame": {
+        "x": 128.0,
+        "y": 831,
+        "width": 134,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#000000"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-5",
+      "type": "artboard",
+      "parent": "$page",
+      "frame": {
+        "x": 1760,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "name": "05 \u00b7 MORE THAN A GROUP. A COMMUNITY.",
+      "background": "#F5F5F5"
+    },
+    {
+      "id": "intro-5.artwork",
+      "type": "image",
+      "parent": "intro-5",
+      "frame": {
+        "x": 0.0,
+        "y": 42.2,
+        "width": 390,
+        "height": 847.9104477611941
+      },
+      "asset": "introjoinclubs",
+      "fit": "stretch",
+      "name": "Source WebP \u00b7 embedded monochrome PNG"
+    },
+    {
+      "id": "intro-5.title",
+      "type": "text",
+      "parent": "intro-5",
+      "frame": {
+        "x": 40,
+        "y": 569.7,
+        "width": 310,
+        "height": 55.2
+      },
+      "text": "MORE THAN A GROUP.\nA COMMUNITY.",
+      "styleRef": "display",
+      "style": {}
+    },
+    {
+      "id": "intro-5.description",
+      "type": "text",
+      "parent": "intro-5",
+      "frame": {
+        "x": 40,
+        "y": 636.9000000000001,
+        "width": 310,
+        "height": 62.4
+      },
+      "text": "Start something together, or find your place in a group you trust.",
+      "styleRef": "body",
+      "style": {}
+    },
+    {
+      "id": "intro-5.indicator-1",
+      "type": "shape",
+      "parent": "intro-5",
+      "frame": {
+        "x": 154.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-5.indicator-2",
+      "type": "shape",
+      "parent": "intro-5",
+      "frame": {
+        "x": 169.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-5.indicator-3",
+      "type": "shape",
+      "parent": "intro-5",
+      "frame": {
+        "x": 184.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-5.indicator-4",
+      "type": "shape",
+      "parent": "intro-5",
+      "frame": {
+        "x": 199.0,
+        "y": 719.12,
+        "width": 7,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#9E9E9E73"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-5.indicator-5",
+      "type": "shape",
+      "parent": "intro-5",
+      "frame": {
+        "x": 214.0,
+        "y": 719.12,
+        "width": 22,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#7C3AED"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "intro-5.continue",
+      "type": "group",
+      "parent": "intro-5",
+      "frame": {
+        "x": 16,
+        "y": 754,
+        "width": 358,
+        "height": 56
+      },
+      "flow": "welcome"
+    },
+    {
+      "id": "intro-5.continue.background",
+      "type": "shape",
+      "parent": "intro-5.continue",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 358,
+        "height": 56
+      },
+      "radius": 28.0,
+      "style": {
+        "fills": [
+          "#000000"
+        ],
+        "borders": []
+      }
+    },
+    {
+      "id": "intro-5.continue.label",
+      "type": "text",
+      "parent": "intro-5.continue",
+      "frame": {
+        "x": 16,
+        "y": 18.25,
+        "width": 326,
+        "height": 19.5
+      },
+      "text": "Get Started",
+      "styleRef": "button",
+      "style": {
+        "fontSize": 15,
+        "textColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "intro-5.home-indicator",
+      "type": "shape",
+      "parent": "intro-5",
+      "frame": {
+        "x": 128.0,
+        "y": 831,
+        "width": 134,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#000000"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    },
+    {
+      "id": "welcome",
+      "type": "artboard",
+      "parent": "$page",
+      "frame": {
+        "x": 2200,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "name": "06 \u00b7 Welcome \u00b7 current asset-free layout",
+      "background": "#F5F5F5"
+    },
+    {
+      "id": "welcome.greeting",
+      "type": "text",
+      "parent": "welcome",
+      "frame": {
+        "x": 40,
+        "y": 392,
+        "width": 310,
+        "height": 28
+      },
+      "text": "Welcome to Fundfolk",
+      "styleRef": "body",
+      "style": {
+        "fontSize": 20,
+        "fontWeight": 9
+      }
+    },
+    {
+      "id": "welcome.slogan",
+      "type": "text",
+      "parent": "welcome",
+      "frame": {
+        "x": 24,
+        "y": 428,
+        "width": 342,
+        "height": 125
+      },
+      "text": "BIG THINGS.\nTOGETHER.",
+      "styleRef": "display",
+      "style": {
+        "fontSize": 60,
+        "lineHeight": 62.4,
+        "kerning": -0.6
+      }
+    },
+    {
+      "id": "welcome.supporting",
+      "type": "text",
+      "parent": "welcome",
+      "frame": {
+        "x": 24,
+        "y": 600.05,
+        "width": 342,
+        "height": 40
+      },
+      "text": "Save together. Plan together. Grow together.",
+      "styleRef": "body",
+      "style": {
+        "fontSize": 14,
+        "lineHeight": 19.6
+      }
+    },
+    {
+      "id": "welcome.project-a",
+      "type": "text",
+      "parent": "welcome",
+      "frame": {
+        "x": 132,
+        "y": 636,
+        "width": 14,
+        "height": 18
+      },
+      "text": "a ",
+      "styleRef": "body",
+      "style": {
+        "fontSize": 12,
+        "lineHeight": 15.6,
+        "textColor": "#777777",
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "welcome.project-c",
+      "type": "text",
+      "parent": "welcome",
+      "frame": {
+        "x": 145,
+        "y": 634,
+        "width": 14,
+        "height": 20
+      },
+      "text": "C",
+      "styleRef": "body",
+      "style": {
+        "fontSize": 14.16,
+        "lineHeight": 18.4,
+        "fontWeight": 9,
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "welcome.project-bars-framed",
+      "type": "svg",
+      "parent": "welcome",
+      "frame": {
+        "x": 144,
+        "y": 634,
+        "width": 10,
+        "height": 18
+      },
+      "asset": "community-bars",
+      "fit": "stretch",
+      "name": "Community C \u00b7 editable vector currency strokes"
+    },
+    {
+      "id": "welcome.project-word",
+      "type": "text",
+      "parent": "welcome",
+      "frame": {
+        "x": 156,
+        "y": 636,
+        "width": 66,
+        "height": 18
+      },
+      "text": "ommunity",
+      "styleRef": "body",
+      "style": {
+        "fontSize": 12,
+        "lineHeight": 15.6,
+        "fontWeight": 9,
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "welcome.project-suffix",
+      "type": "text",
+      "parent": "welcome",
+      "frame": {
+        "x": 220,
+        "y": 636,
+        "width": 50,
+        "height": 18
+      },
+      "text": " project",
+      "styleRef": "body",
+      "style": {
+        "fontSize": 12,
+        "lineHeight": 15.6,
+        "textColor": "#777777",
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "welcome.create",
+      "type": "group",
+      "parent": "welcome",
+      "frame": {
+        "x": 24,
+        "y": 690,
+        "width": 342,
+        "height": 54
+      }
+    },
+    {
+      "id": "welcome.create.background",
+      "type": "shape",
+      "parent": "welcome.create",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 342,
+        "height": 54
+      },
+      "radius": 27.0,
+      "style": {
+        "fills": [
+          "#000000"
+        ],
+        "borders": []
+      }
+    },
+    {
+      "id": "welcome.create.label",
+      "type": "text",
+      "parent": "welcome.create",
+      "frame": {
+        "x": 16,
+        "y": 15.299999999999999,
+        "width": 310,
+        "height": 23.400000000000002
+      },
+      "text": "Create account",
+      "styleRef": "button",
+      "style": {
+        "fontSize": 18,
+        "textColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "welcome.signin",
+      "type": "group",
+      "parent": "welcome",
+      "frame": {
+        "x": 24,
+        "y": 756,
+        "width": 342,
+        "height": 54
+      }
+    },
+    {
+      "id": "welcome.signin.background",
+      "type": "shape",
+      "parent": "welcome.signin",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 342,
+        "height": 54
+      },
+      "radius": 27.0,
+      "style": {
+        "fills": [],
+        "borders": [
+          {
+            "color": "#000000",
+            "thickness": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "welcome.signin.label",
+      "type": "text",
+      "parent": "welcome.signin",
+      "frame": {
+        "x": 16,
+        "y": 15.299999999999999,
+        "width": 310,
+        "height": 23.400000000000002
+      },
+      "text": "I already have an account",
+      "styleRef": "button",
+      "style": {
+        "fontSize": 18,
+        "textColor": "#000000"
+      }
+    },
+    {
+      "id": "welcome.home-indicator",
+      "type": "shape",
+      "parent": "welcome",
+      "frame": {
+        "x": 128,
+        "y": 831,
+        "width": 134,
+        "height": 5
+      },
+      "style": {
+        "fills": [
+          "#000000"
+        ],
+        "borders": []
+      },
+      "radius": 2.5
+    }
+  ]
+}

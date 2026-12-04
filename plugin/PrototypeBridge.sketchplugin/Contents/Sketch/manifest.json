@@ -1,0 +1,9 @@
+{
+  "name": "Sketch Connect",
+  "identifier": "local.sketch-connect",
+  "version": "0.1.0",
+  "compatibleVersion": "101.8",
+  "disableCocoaScriptPreprocessor": true,
+  "scope": "application",
+  "commands": [{"name": "Dispatch", "identifier": "dispatch", "script": "bridge.js", "handler": "onRun"}]
+}

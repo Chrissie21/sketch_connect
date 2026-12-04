@@ -1,0 +1,22 @@
+{
+  "screenSize": [
+    390,
+    844
+  ],
+  "sourceRoot": "/Users/weirdoo/Documents/Code/Fundfolk/frontend",
+  "files": {
+    "lib/core/presentation/design/onboarding_design.dart": "b3492cccb0360b82e623ebad3bb82402d7dcf8aea986d668968d0c51ff689b3a",
+    "lib/features/onboarding/presentation/widgets/onboarding_tour.dart": "cdd2cd8971af4bbb7949c5d9d6c3d87edcf30fbd8cd2cb89d170882cfa04a236",
+    "lib/features/onboarding/presentation/widgets/onboarding_tour_slide.dart": "656569ee95d17cdc902c0fca0c2418905614b8c33817b59908c24c11b94c755e",
+    "lib/features/onboarding/presentation/widgets/onboarding_tour_artwork.dart": "da7fe3e776b877fc12670b61a12b2346d342c1182263b35bca1c6c4e763e1302",
+    "lib/features/onboarding/presentation/widgets/onboarding_welcome.dart": "4a501341f596a19f47d19e87111c08cb0c025dcb563074e939d27b0b8d792b15",
+    "lib/features/onboarding/presentation/widgets/onboarding_welcome_details.dart": "68f7cbf485ff77ea553e1c720196dc737d3994dd03bcff0a99c1750c957a061a",
+    "lib/core/presentation/design/theme.dart": "303e140d5703687fe3eebe53f8739b3c1a6ba016fefb5868a65e1789f3234d0a"
+  },
+  "limits": [
+    "Static light-mode composition, not a Flutter render or pixel-equivalence proof.",
+    "Six opening screens end at welcome; account buttons are drawn but not connected yet.",
+    "Existing third-party reference artwork is reproduced because the current Flutter UI uses it; do not publish it as original Fundfolk artwork.",
+    "No live gestures, timing, form input or authentication."
+  ]
+}

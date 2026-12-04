@@ -1,0 +1,735 @@
+{
+  "version": 1,
+  "project": "pocket-flow",
+  "page": "Pocket \u00b7 Contribution flow",
+  "start": "home",
+  "styles": {
+    "eyebrow": {
+      "fontFamily": "Helvetica Neue",
+      "fontSize": 12,
+      "fontWeight": 6,
+      "textColor": "#6B7370",
+      "alignment": "left"
+    },
+    "heading": {
+      "fontFamily": "Helvetica Neue",
+      "fontSize": 32,
+      "fontWeight": 7,
+      "textColor": "#163B30",
+      "alignment": "left"
+    },
+    "body": {
+      "fontFamily": "Helvetica Neue",
+      "fontSize": 16,
+      "fontWeight": 4,
+      "textColor": "#61746B",
+      "alignment": "left"
+    },
+    "buttonLabel": {
+      "fontFamily": "Helvetica Neue",
+      "fontSize": 17,
+      "fontWeight": 6,
+      "textColor": "#FFFFFF",
+      "alignment": "center"
+    }
+  },
+  "components": {
+    "primary": [
+      {
+        "id": "background",
+        "type": "shape",
+        "parent": "$root",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 342,
+          "height": 56
+        },
+        "radius": 16,
+        "style": {
+          "fills": [
+            "#16674B"
+          ],
+          "borders": []
+        }
+      },
+      {
+        "id": "label",
+        "type": "text",
+        "parent": "$root",
+        "text": "Continue",
+        "frame": {
+          "x": 12,
+          "y": 17,
+          "width": 318,
+          "height": 24
+        },
+        "styleRef": "buttonLabel"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "home",
+      "type": "artboard",
+      "parent": "$page",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "name": "Home",
+      "background": "#F6F8F2"
+    },
+    {
+      "id": "home.brand",
+      "type": "text",
+      "parent": "home",
+      "frame": {
+        "x": 24,
+        "y": 58,
+        "width": 342,
+        "height": 24
+      },
+      "text": "POCKET   /   TOGETHER, FORWARD",
+      "styleRef": "eyebrow"
+    },
+    {
+      "id": "home.title",
+      "type": "text",
+      "parent": "home",
+      "frame": {
+        "x": 24,
+        "y": 124,
+        "width": 342,
+        "height": 92
+      },
+      "text": "Make room\nfor what matters.",
+      "styleRef": "heading"
+    },
+    {
+      "id": "home.subtitle",
+      "type": "text",
+      "parent": "home",
+      "frame": {
+        "x": 24,
+        "y": 230,
+        "width": 342,
+        "height": 56
+      },
+      "text": "A little saved. A lot closer.",
+      "styleRef": "body"
+    },
+    {
+      "id": "home.balance",
+      "type": "shape",
+      "parent": "home",
+      "frame": {
+        "x": 24,
+        "y": 318,
+        "width": 342,
+        "height": 184
+      },
+      "radius": 24,
+      "style": {
+        "fills": [
+          "#163B30"
+        ],
+        "borders": []
+      }
+    },
+    {
+      "id": "home.balance-label",
+      "type": "text",
+      "parent": "home",
+      "frame": {
+        "x": 44,
+        "y": 342,
+        "width": 300,
+        "height": 24
+      },
+      "text": "TOTAL SAVED",
+      "styleRef": "eyebrow",
+      "style": {
+        "textColor": "#B5D3BE"
+      }
+    },
+    {
+      "id": "home.balance-value",
+      "type": "text",
+      "parent": "home",
+      "frame": {
+        "x": 44,
+        "y": 384,
+        "width": 300,
+        "height": 54
+      },
+      "text": "TZS 245,000",
+      "styleRef": "heading",
+      "style": {
+        "fontSize": 34,
+        "textColor": "#FFFFFF"
+      }
+    },
+    {
+      "id": "home.balance-note",
+      "type": "text",
+      "parent": "home",
+      "frame": {
+        "x": 44,
+        "y": 450,
+        "width": 300,
+        "height": 28
+      },
+      "text": "One goal. A little closer every week.",
+      "styleRef": "body",
+      "style": {
+        "fontSize": 14,
+        "textColor": "#B5D3BE"
+      }
+    },
+    {
+      "id": "home.section",
+      "type": "text",
+      "parent": "home",
+      "frame": {
+        "x": 24,
+        "y": 548,
+        "width": 342,
+        "height": 24
+      },
+      "text": "YOUR GROUP",
+      "styleRef": "eyebrow"
+    },
+    {
+      "id": "home.group-card",
+      "type": "shape",
+      "parent": "home",
+      "frame": {
+        "x": 24,
+        "y": 590,
+        "width": 342,
+        "height": 98
+      },
+      "radius": 16,
+      "style": {
+        "fills": [
+          "#E6EDDF"
+        ],
+        "borders": []
+      }
+    },
+    {
+      "id": "home.group-name",
+      "type": "text",
+      "parent": "home",
+      "frame": {
+        "x": 44,
+        "y": 610,
+        "width": 300,
+        "height": 26
+      },
+      "text": "Weekend Fund",
+      "styleRef": "body",
+      "style": {
+        "fontSize": 20,
+        "textColor": "#163B30",
+        "fontWeight": 6
+      }
+    },
+    {
+      "id": "home.group-detail",
+      "type": "text",
+      "parent": "home",
+      "frame": {
+        "x": 44,
+        "y": 648,
+        "width": 300,
+        "height": 24
+      },
+      "text": "8 members \u00b7 Next round on Friday",
+      "styleRef": "body",
+      "style": {
+        "fontSize": 13
+      }
+    },
+    {
+      "id": "home.cta",
+      "type": "component",
+      "parent": "home",
+      "frame": {
+        "x": 24,
+        "y": 730,
+        "width": 342,
+        "height": 56
+      },
+      "component": "primary",
+      "overrides": {
+        "label": {
+          "text": "Open Weekend Fund"
+        }
+      },
+      "flow": "group"
+    },
+    {
+      "id": "group",
+      "type": "artboard",
+      "parent": "$page",
+      "frame": {
+        "x": 440,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "name": "Group",
+      "background": "#F6F8F2"
+    },
+    {
+      "id": "group.brand",
+      "type": "text",
+      "parent": "group",
+      "frame": {
+        "x": 24,
+        "y": 58,
+        "width": 342,
+        "height": 24
+      },
+      "text": "POCKET   /   TOGETHER, FORWARD",
+      "styleRef": "eyebrow"
+    },
+    {
+      "id": "group.title",
+      "type": "text",
+      "parent": "group",
+      "frame": {
+        "x": 24,
+        "y": 124,
+        "width": 342,
+        "height": 92
+      },
+      "text": "Your people.\nYour next big thing.",
+      "styleRef": "heading"
+    },
+    {
+      "id": "group.subtitle",
+      "type": "text",
+      "parent": "group",
+      "frame": {
+        "x": 24,
+        "y": 230,
+        "width": 342,
+        "height": 56
+      },
+      "text": "Weekend Fund \u00b7 8 members",
+      "styleRef": "body"
+    },
+    {
+      "id": "group.card",
+      "type": "shape",
+      "parent": "group",
+      "frame": {
+        "x": 24,
+        "y": 318,
+        "width": 342,
+        "height": 232
+      },
+      "radius": 24,
+      "style": {
+        "fills": [
+          "#E6EDDF"
+        ],
+        "borders": []
+      }
+    },
+    {
+      "id": "group.goal-label",
+      "type": "text",
+      "parent": "group",
+      "frame": {
+        "x": 44,
+        "y": 344,
+        "width": 300,
+        "height": 24
+      },
+      "text": "OUR SHARED GOAL",
+      "styleRef": "eyebrow"
+    },
+    {
+      "id": "group.goal",
+      "type": "text",
+      "parent": "group",
+      "frame": {
+        "x": 44,
+        "y": 388,
+        "width": 300,
+        "height": 40
+      },
+      "text": "A weekend away",
+      "styleRef": "heading",
+      "style": {
+        "fontSize": 26
+      }
+    },
+    {
+      "id": "group.track",
+      "type": "shape",
+      "parent": "group",
+      "frame": {
+        "x": 44,
+        "y": 456,
+        "width": 302,
+        "height": 10
+      },
+      "radius": 5,
+      "style": {
+        "fills": [
+          "#CAD9C6"
+        ],
+        "borders": []
+      }
+    },
+    {
+      "id": "group.progress",
+      "type": "shape",
+      "parent": "group",
+      "frame": {
+        "x": 44,
+        "y": 456,
+        "width": 196,
+        "height": 10
+      },
+      "radius": 5,
+      "style": {
+        "fills": [
+          "#16674B"
+        ],
+        "borders": []
+      }
+    },
+    {
+      "id": "group.amount",
+      "type": "text",
+      "parent": "group",
+      "frame": {
+        "x": 44,
+        "y": 488,
+        "width": 300,
+        "height": 26
+      },
+      "text": "TZS 650,000 of 1,000,000",
+      "styleRef": "body",
+      "style": {
+        "fontSize": 15
+      }
+    },
+    {
+      "id": "group.note",
+      "type": "text",
+      "parent": "group",
+      "frame": {
+        "x": 24,
+        "y": 590,
+        "width": 342,
+        "height": 72
+      },
+      "text": "Every contribution moves the whole group forward.",
+      "styleRef": "body"
+    },
+    {
+      "id": "group.cta",
+      "type": "component",
+      "parent": "group",
+      "frame": {
+        "x": 24,
+        "y": 730,
+        "width": 342,
+        "height": 56
+      },
+      "component": "primary",
+      "overrides": {
+        "label": {
+          "text": "Make a contribution"
+        }
+      },
+      "flow": "contribute"
+    },
+    {
+      "id": "contribute",
+      "type": "artboard",
+      "parent": "$page",
+      "frame": {
+        "x": 880,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "name": "Contribute",
+      "background": "#F6F8F2"
+    },
+    {
+      "id": "contribute.brand",
+      "type": "text",
+      "parent": "contribute",
+      "frame": {
+        "x": 24,
+        "y": 58,
+        "width": 342,
+        "height": 24
+      },
+      "text": "POCKET   /   TOGETHER, FORWARD",
+      "styleRef": "eyebrow"
+    },
+    {
+      "id": "contribute.title",
+      "type": "text",
+      "parent": "contribute",
+      "frame": {
+        "x": 24,
+        "y": 124,
+        "width": 342,
+        "height": 92
+      },
+      "text": "Small step.\nReal progress.",
+      "styleRef": "heading"
+    },
+    {
+      "id": "contribute.subtitle",
+      "type": "text",
+      "parent": "contribute",
+      "frame": {
+        "x": 24,
+        "y": 230,
+        "width": 342,
+        "height": 56
+      },
+      "text": "Choose a contribution to the Weekend Fund.",
+      "styleRef": "body"
+    },
+    {
+      "id": "contribute.amount-label",
+      "type": "text",
+      "parent": "contribute",
+      "frame": {
+        "x": 24,
+        "y": 324,
+        "width": 342,
+        "height": 24
+      },
+      "text": "CONTRIBUTION AMOUNT",
+      "styleRef": "eyebrow"
+    },
+    {
+      "id": "contribute.amount-card",
+      "type": "shape",
+      "parent": "contribute",
+      "frame": {
+        "x": 24,
+        "y": 370,
+        "width": 342,
+        "height": 120
+      },
+      "radius": 24,
+      "style": {
+        "fills": [
+          "#E6EDDF"
+        ],
+        "borders": []
+      }
+    },
+    {
+      "id": "contribute.amount",
+      "type": "text",
+      "parent": "contribute",
+      "frame": {
+        "x": 44,
+        "y": 404,
+        "width": 302,
+        "height": 50
+      },
+      "text": "TZS 25,000",
+      "styleRef": "heading",
+      "style": {
+        "fontSize": 34
+      }
+    },
+    {
+      "id": "contribute.note",
+      "type": "text",
+      "parent": "contribute",
+      "frame": {
+        "x": 24,
+        "y": 518,
+        "width": 342,
+        "height": 54
+      },
+      "text": "Prototype amount \u00b7 No money will move",
+      "styleRef": "body",
+      "style": {
+        "fontSize": 14
+      }
+    },
+    {
+      "id": "contribute.review",
+      "type": "text",
+      "parent": "contribute",
+      "frame": {
+        "x": 24,
+        "y": 610,
+        "width": 342,
+        "height": 72
+      },
+      "text": "Weekend Fund\nYou will see a confirmation next.",
+      "styleRef": "body"
+    },
+    {
+      "id": "contribute.cta",
+      "type": "component",
+      "parent": "contribute",
+      "frame": {
+        "x": 24,
+        "y": 730,
+        "width": 342,
+        "height": 56
+      },
+      "component": "primary",
+      "overrides": {
+        "label": {
+          "text": "Confirm contribution"
+        }
+      },
+      "flow": "success"
+    },
+    {
+      "id": "success",
+      "type": "artboard",
+      "parent": "$page",
+      "frame": {
+        "x": 1320,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "name": "Success",
+      "background": "#F6F8F2"
+    },
+    {
+      "id": "success.brand",
+      "type": "text",
+      "parent": "success",
+      "frame": {
+        "x": 24,
+        "y": 58,
+        "width": 342,
+        "height": 24
+      },
+      "text": "POCKET   /   TOGETHER, FORWARD",
+      "styleRef": "eyebrow"
+    },
+    {
+      "id": "success.title",
+      "type": "text",
+      "parent": "success",
+      "frame": {
+        "x": 24,
+        "y": 124,
+        "width": 342,
+        "height": 92
+      },
+      "text": "You showed up.\nIt adds up.",
+      "styleRef": "heading"
+    },
+    {
+      "id": "success.subtitle",
+      "type": "text",
+      "parent": "success",
+      "frame": {
+        "x": 24,
+        "y": 230,
+        "width": 342,
+        "height": 56
+      },
+      "text": "Your contribution is recorded in this prototype.",
+      "styleRef": "body"
+    },
+    {
+      "id": "success.icon",
+      "type": "shape",
+      "parent": "success",
+      "frame": {
+        "x": 24,
+        "y": 324,
+        "width": 80,
+        "height": 80
+      },
+      "radius": 40,
+      "style": {
+        "fills": [
+          "#D5E8C8"
+        ],
+        "borders": []
+      }
+    },
+    {
+      "id": "success.check",
+      "type": "text",
+      "parent": "success",
+      "frame": {
+        "x": 24,
+        "y": 340,
+        "width": 80,
+        "height": 54
+      },
+      "text": "\u2713",
+      "styleRef": "heading",
+      "style": {
+        "alignment": "center",
+        "fontSize": 36
+      }
+    },
+    {
+      "id": "success.amount",
+      "type": "text",
+      "parent": "success",
+      "frame": {
+        "x": 24,
+        "y": 452,
+        "width": 342,
+        "height": 54
+      },
+      "text": "TZS 25,000",
+      "styleRef": "heading"
+    },
+    {
+      "id": "success.receipt",
+      "type": "text",
+      "parent": "success",
+      "frame": {
+        "x": 24,
+        "y": 528,
+        "width": 342,
+        "height": 80
+      },
+      "text": "Added to Weekend Fund\nExample receipt \u00b7 UI prototype only",
+      "styleRef": "body"
+    },
+    {
+      "id": "success.cta",
+      "type": "component",
+      "parent": "success",
+      "frame": {
+        "x": 24,
+        "y": 730,
+        "width": 342,
+        "height": 56
+      },
+      "component": "primary",
+      "overrides": {
+        "label": {
+          "text": "Back to dashboard"
+        }
+      },
+      "flow": "home"
+    }
+  ]
+}
